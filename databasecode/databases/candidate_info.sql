@@ -1,0 +1,1 @@
+create database candidate_info
